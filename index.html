@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FocusForge</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1>🔥 FocusForge</h1>
+  <p>Track Focus • Control Distractions • Improve Daily</p>
+</header>
+
+<main class="grid">
+
+<!-- Focus Timer -->
+<section class="card">
+  <h2>⏱ Focus Timer</h2>
+  <div id="timer">25:00</div>
+  <button onclick="startTimer()">Start Focus</button>
+  <button onclick="resetTimer()">Reset</button>
+  <button class="danger" onclick="addDistraction()">I Got Distracted</button>
+</section>
+
+<!-- Stats -->
+<section class="card">
+  <h2>📊 Today’s Stats</h2>
+  <p>Focused Time: <b><span id="focusTime">0</span> min</b></p>
+  <p>Distractions: <b><span id="distractions">0</span></b></p>
+  <p>Focus Score: <b><span id="focusScore">0</span>%</b></p>
+</section>
+
+<!-- Graph -->
+<section class="card">
+  <h2>📈 Focus vs Distraction</h2>
+  <canvas id="focusChart"></canvas>
+  <p id="chartLabel"></p>
+</section>
+
+<!-- Monthly Progress -->
+<section class="card">
+  <h2>🗓 Monthly Progress</h2>
+  <p>Total Focus This Month: <b><span id="monthlyFocus">0</span> min</b></p>
+  <p>Total Distractions: <b><span id="monthlyDistractions">0</span></b></p>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
